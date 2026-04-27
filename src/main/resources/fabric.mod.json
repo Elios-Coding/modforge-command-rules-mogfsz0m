@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "command-rules-mogfsz0m",
+  "version": "${version}",
+  "name": "DropMultiplier",
+  "description": "Client-side Fabric mod for 1.21.11 that multiplies picked-up item stacks by a fixed multiplier via a Mixin injection.",
+  "authors": [
+    "Elio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/command-rules-mogfsz0m/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.modforge.commandrules.CommandRulesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "command-rules-mogfsz0m.mixins.json"
+  ]
+}
